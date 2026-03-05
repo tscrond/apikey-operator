@@ -1,0 +1,9 @@
+apiVersion: apps.tscrond.com/v1alpha1
+kind: APIKey
+metadata:
+  labels:
+    app.kubernetes.io/name: apikey-operator
+    app.kubernetes.io/managed-by: kustomize
+  name: apikey-sample
+spec:
+  # TODO(user): Add fields here

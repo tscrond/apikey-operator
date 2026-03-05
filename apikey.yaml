@@ -1,0 +1,38 @@
+apiVersion: apps.tscrond.com/v1alpha1
+kind: APIKey
+metadata:
+  labels:
+    app.kubernetes.io/name: apikey-operator
+    app.kubernetes.io/managed-by: kustomize
+  name: apikey-sample
+spec:
+  name: "apikey1"
+  key: "aksdpfokp1234k-erfaerjt0erj"
+  chain: "solana"
+  owner: "bobaklabs"
+---
+apiVersion: apps.tscrond.com/v1alpha1
+kind: APIKey
+metadata:
+  labels:
+    app.kubernetes.io/name: apikey-operator
+    app.kubernetes.io/managed-by: kustomize
+  name: apikey-hostex
+spec:
+  name: "apikey-hostex"
+  key: "C7TnxifFi7klLMd4Z7S9mIXmpK5JEcXn"
+  chain: "polygon"
+  owner: "hostex"
+---
+apiVersion: apps.tscrond.com/v1alpha1
+kind: APIKey
+metadata:
+  labels:
+    app.kubernetes.io/name: apikey-operator
+    app.kubernetes.io/managed-by: kustomize
+  name: apikey-firmex
+spec:
+  name: "firmex-eth"
+  key: "adfgapretyjp3fdsgodfaopak"
+  chain: "ethereum"
+  owner: "firmex"
